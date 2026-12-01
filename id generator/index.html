@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student ID Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Library for downloading ID card -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student ID Card Generator</h1>
+        <p>Create your own professional student ID card</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Input Form -->
+        <section class="form-section">
+
+            <h2>Student Information</h2>
+
+            <form id="idForm">
+
+                <label>Student Full Name</label>
+                <input type="text" id="name" placeholder="Enter full name" required>
+
+                <label>College / University</label>
+                <input type="text" id="college" placeholder="Enter college name" required>
+
+                <label>Student ID / Roll Number</label>
+                <input type="text" id="studentId" placeholder="Enter student ID" required>
+
+                <label>Course</label>
+                <input type="text" id="course" placeholder="B.Tech / BCA / BBA" required>
+
+                <label>Department</label>
+                <input type="text" id="department" placeholder="Computer Science" required>
+
+                <label>Date of Birth</label>
+                <input type="date" id="dob">
+
+                <label>Gender</label>
+                <select id="gender">
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter email">
+
+                <label>Upload Student Photo</label>
+                <input type="file" id="photo" accept="image/*">
+
+                <button type="submit" class="generate-btn">
+                    Generate ID Card
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ID Card Preview -->
+        <section class="preview-section">
+
+            <h2>ID Card Preview</h2>
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <h3 id="cardCollege">YOUR COLLEGE NAME</h3>
+                    <p>STUDENT IDENTITY CARD</p>
+                </div>
+
+                <div class="photo-container">
+                    <img id="cardPhoto"
+                    src="https://placehold.co/150x150?text=Photo"
+                    alt="Student photo">
+                </div>
+
+                <h2 id="cardName">Student Name</h2>
+
+                <p class="student-label">STUDENT</p>
+
+                <div class="details">
+
+                    <p>
+                        <strong>ID:</strong>
+                        <span id="cardId">STU0001</span>
+                    </p>
+
+                    <p>
+                        <strong>Course:</strong>
+                        <span id="cardCourse">Your Course</span>
+                    </p>
+
+                    <p>
+                        <strong>Department:</strong>
+                        <span id="cardDepartment">Your Department</span>
+                    </p>
+
+                    <p>
+                        <strong>DOB:</strong>
+                        <span id="cardDob">DD/MM/YYYY</span>
+                    </p>
+
+                    <p>
+                        <strong>Gender:</strong>
+                        <span id="cardGender">-</span>
+                    </p>
+
+                    <p>
+                        <strong>Phone:</strong>
+                        <span id="cardPhone">-</span>
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <span id="cardEmail">-</span>
+                    </p>
+
+                </div>
+
+                <div class="card-footer">
+                    <p>STUDENT DEMO ID CARD</p>
+                </div>
+
+            </div>
+
+            <button onclick="downloadCard()" class="download-btn">
+                Download ID Card
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

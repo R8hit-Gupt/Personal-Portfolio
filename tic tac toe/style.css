@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 35px;
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 25px;
+}
+
+.player h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.player span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+#status {
+    margin-bottom: 20px;
+    color: #facc15;
+    font-size: 20px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 330px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1 / 1;
+    border: none;
+    border-radius: 12px;
+    background: #ffffff;
+    font-size: 55px;
+    font-weight: bold;
+    color: #6d5dfc;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.cell:hover:empty {
+    background: #ddd6fe;
+    transform: scale(1.04);
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#newGame {
+    background: #a78bfa;
+    color: #141e30;
+}
+
+#resetGame {
+    background: #facc15;
+    color: #141e30;
+}
+
+.buttons button:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #bbb;
+}
+
+@media (max-width: 450px) {
+
+    .game-container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .score-board {
+        gap: 40px;
+    }
+
+    .cell {
+        font-size: 42px;
+    }
+
+}

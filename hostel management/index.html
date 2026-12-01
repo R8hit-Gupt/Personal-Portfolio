@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusStay - Hostel Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>CampusStay</h2>
+        <p class="admin-text">ADMIN PANEL</p>
+
+        <a href="#dashboard">Dashboard</a>
+        <a href="#add-student">Add Student</a>
+        <a href="#student-list">Student List</a>
+
+        <div class="sidebar-footer">
+            Hostel Management System
+        </div>
+    </div>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Hostel Dashboard</h1>
+                <p>Manage your hostel students easily.</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>👤</span>
+                <strong>Admin</strong>
+            </div>
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <h2>Dashboard Overview</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <p>Total Students</p>
+                    <h2 id="totalStudents">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Rooms</p>
+                    <h2>50</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Available Rooms</p>
+                    <h2 id="availableRooms">50</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Hostel Capacity</p>
+                    <h2>100</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Add Student Form -->
+        <section id="add-student" class="form-section">
+
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Student Name</label>
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="Enter student name"
+                            required>
+                    </div>
+
+                    <div>
+                        <label>Student ID</label>
+                        <input
+                            type="text"
+                            id="studentId"
+                            placeholder="Enter student ID"
+                            required>
+                    </div>
+
+                    <div>
+                        <label>Course</label>
+                        <input
+                            type="text"
+                            id="course"
+                            placeholder="B.Tech / BCA / BBA"
+                            required>
+                    </div>
+
+                    <div>
+                        <label>Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter phone number"
+                            required>
+                    </div>
+
+                    <div>
+                        <label>Room Number</label>
+                        <input
+                            type="text"
+                            id="room"
+                            placeholder="Example: 101"
+                            required>
+                    </div>
+
+                    <div>
+                        <label>Gender</label>
+                        <select id="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add Student
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Student List -->
+        <section id="student-list" class="table-section">
+
+            <div class="table-header">
+                <div>
+                    <h2>Student Records</h2>
+                    <p>View and manage registered students.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search students...">
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Room</th>
+                            <th>Gender</th>
+                            <th>Phone</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="emptyMessage">No students added yet.</p>
+
+        </section>
+
+        <footer>
+            © 2026 CampusStay | Hostel Management System
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
